@@ -1,0 +1,64 @@
+.exploreContainer {
+    padding-top: calc(var(--navbar-height) + 2rem);
+    min-height: 100vh;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+.header {
+    margin-bottom: 2rem;
+}
+
+.title {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.description {
+    color: var(--gray-400);
+}
+
+.filters {
+    display: flex;
+    gap: 0.75rem;
+    overflow-x: auto;
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+    scrollbar-width: none;
+    /* Hide scrollbar Firefox */
+}
+
+.filters::-webkit-scrollbar {
+    display: none;
+    /* Hide scrollbar Chrome/Safari */
+}
+
+.filterBtn {
+    background: var(--gray-100);
+    border: 1px solid transparent;
+    padding: 0.5rem 1rem;
+    border-radius: 99px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    white-space: nowrap;
+    color: var(--gray-800);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.filterBtn:hover,
+.filterBtn[data-active="true"] {
+    background: var(--foreground);
+    color: var(--background);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+}

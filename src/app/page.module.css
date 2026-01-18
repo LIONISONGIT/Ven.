@@ -1,0 +1,171 @@
+.main {
+  padding-top: calc(var(--navbar-height) + 2rem);
+  min-height: 100vh;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4rem 1.5rem;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  position: relative;
+}
+
+.heroContent {
+  max-width: 50%;
+  position: relative;
+  z-index: 2;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: rgba(108, 92, 231, 0.1);
+  color: var(--accent-primary);
+  border-radius: 99px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  border: 1px solid rgba(108, 92, 231, 0.2);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 4rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  margin-bottom: 1.5rem;
+  background: linear-gradient(to right, var(--foreground), var(--gray-400));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  color: var(--gray-400);
+  line-height: 1.6;
+  margin-bottom: 2.5rem;
+  max-width: 90%;
+}
+
+.heroActions {
+  display: flex;
+  gap: 1rem;
+}
+
+.heroVisual {
+  position: relative;
+  width: 45%;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* doodle background pattern */
+  background-image: radial-gradient(var(--gray-200) 1px, transparent 1px);
+  background-size: 20px 20px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+/* Floating Doodle Elements */
+.doodle {
+  position: absolute;
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+/* Moving Text Animation */
+.textScrollContainer {
+  height: 1.2em;
+  /* Height of one line */
+  overflow: hidden;
+  display: inline-block;
+  vertical-align: bottom;
+  position: relative;
+  width: 250px;
+  /* Adjust based on word length */
+}
+
+.textScrollWrapper {
+  animation: scrollUp 6s ease-in-out infinite;
+}
+
+.scrollWord {
+  display: block;
+  height: 1.2em;
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  padding-bottom: 0.1em;
+  /* fix clips */
+}
+
+@keyframes scrollUp {
+
+  0%,
+  15% {
+    transform: translateY(0);
+  }
+
+  25%,
+  40% {
+    transform: translateY(-1.2em);
+  }
+
+  50%,
+  65% {
+    transform: translateY(-2.4em);
+  }
+
+  75%,
+  90% {
+    transform: translateY(-3.6em);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+
+  /* Loop back logic needed or duplicate first item */
+}
+
+.section {
+  max-width: var(--max-width);
+  margin: 4rem auto;
+  padding: 0 1.5rem;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+
+.sectionTitle {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.eventGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+}
